@@ -1,0 +1,17 @@
+[package]
+name = "podmesh-macos-mount"
+version = "2.5.3"
+edition = "2021"
+description = "PodMesh macOS Native Drive Mount Utility (~/MeshFS & /Volumes/MeshFS) via FUSE-T / macOS Native NFS Loopback / macFUSE & 4MB CAS (Zero-Sudo Userland-First + Optional Global Mode)"
+license = "MPL-2.0"
+authors = ["Xavier de Poorter <xavier@xavdp.pro>"]
+
+[[bin]]
+name = "podmesh-macos-mount"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+lto = true
+strip = true
+panic = "abort"
