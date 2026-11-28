@@ -2642,7 +2642,7 @@ mod tests {
     fn test_native_nfs_loopback_backend_uses_nfsmount_and_valid_apple_flags() {
         let backend = FuseBackend::NativeNfsLoopback("/sbin/mount_nfs".to_string());
         let args = build_rclone_args_for_backend(
-            "/Users/gbsinfo/MeshFS",
+            "/Users/operator/MeshFS",
             "http://127.0.0.1:9000",
             "meshfs-default",
             false,
@@ -2662,7 +2662,7 @@ mod tests {
     fn test_fuset_cmount_selection_and_homebrew_nfsmount_fallback() {
         let fuset = FuseBackend::FuseT("/Library/Application Support/fuse-t".to_string());
         let args_cmount = build_rclone_args_for_backend(
-            "/Users/gbsinfo/MeshFS",
+            "/Users/operator/MeshFS",
             "http://127.0.0.1:9000",
             "meshfs-default",
             false,
@@ -2673,7 +2673,7 @@ mod tests {
         assert_eq!(args_cmount[0], "mount");
 
         let args_brew = build_rclone_args_for_backend(
-            "/Users/gbsinfo/MeshFS",
+            "/Users/operator/MeshFS",
             "http://127.0.0.1:9000",
             "meshfs-default",
             false,
@@ -2936,12 +2936,12 @@ rclone v1.75.2-cmount-custom
         let sample_mount_table = "\
 /dev/disk3s1s1 on / (apfs, sealed, local, read-only, journaled)
 devfs on /dev (devfs, local, nobrowse)
-localhost:/ on /Users/gbsinfo/MeshFS-LiveTest-Other (nfs, nodev, nosuid, mounted by gbsinfo)
-localhost:/ on /private/tmp/podmesh-live-mnt (nfs, nodev, nosuid, mounted by gbsinfo)
+localhost:/ on /Users/operator/MeshFS-LiveTest-Other (nfs, nodev, nosuid, mounted by operator)
+localhost:/ on /private/tmp/podmesh-live-mnt (nfs, nodev, nosuid, mounted by operator)
 ";
-        // Sibling prefix `/Users/gbsinfo/MeshFS-LiveTest-Other` must NOT false-match `/Users/gbsinfo/MeshFS-LiveTest`
+        // Sibling prefix `/Users/operator/MeshFS-LiveTest-Other` must NOT false-match `/Users/operator/MeshFS-LiveTest`
         assert!(verify_mountpoint_detached_in_table(
-            "/Users/gbsinfo/MeshFS-LiveTest",
+            "/Users/operator/MeshFS-LiveTest",
             sample_mount_table
         )
         .is_ok());
