@@ -1,6 +1,6 @@
 [package]
 name = "podmesh-macos-mount"
-version = "2.5.3"
+version = "2.5.6"
 edition = "2021"
 description = "PodMesh macOS Native Drive Mount Utility (~/MeshFS & /Volumes/MeshFS) via FUSE-T / macOS Native NFS Loopback / macFUSE & 4MB CAS (Zero-Sudo Userland-First + Optional Global Mode)"
 license = "MPL-2.0"

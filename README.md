@@ -1,4 +1,4 @@
-# PodMesh macOS Mount (`podmesh-macos-mount` v2.5.x)
+# PodMesh macOS Mount (`podmesh-macos-mount` v2.5.6)
 
 Native Apple macOS Drive Mount Utility (`~/MeshFS` & `/Volumes/MeshFS`) for the **PodMesh MeshFS 4 MiB Content-Addressable Storage (CAS)** engine, tailored for **`macos-workstation`** (Apple Silicon `aarch64-apple-darwin` & Intel `x86_64-apple-darwin` on macOS Sonoma, Sequoia, and Tahoe `26.x`).
 
@@ -15,7 +15,7 @@ In accordance with **Shaper OS / PodMesh Sovereignty Laws**, `podmesh-macos-moun
 
 ---
 
-## Key Features in v2.5.x
+## Key Features in v2.5.6
 
 1. **Three-Tier Kextless-First Mount Engine (100% SIP-Compliant on Apple Silicon)**:
    - Modern Apple Silicon Macs (`M1`–`M5`) require booting into Recovery Mode (`csrutil` / Reduced Security) to load legacy third-party `.kext` kernel extensions.
@@ -67,7 +67,7 @@ podmesh-macos-mount status http://127.0.0.1:9000
 ## Companion Laboratory Repository
 
 All live qualification reports on `macos-workstation`, FUSE-T throughput benchmarks, and SHAPER Council counter-reviews are maintained in:
-- `https://github.com/xavdp-pro/podmesh-macos-mount-lab` (branch `v2.5.x`)
+- `https://github.com/xavdp-pro/podmesh-macos-mount-lab` (branch `v2.5.6`)
 
 ---
 
